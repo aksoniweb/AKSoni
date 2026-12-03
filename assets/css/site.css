@@ -89,24 +89,36 @@ a {
     display: inline-flex;
     width: 38px;
     height: 38px;
-    margin: 0;
-    padding: 0;
     align-items: center;
     justify-content: center;
-    background: transparent;
-    border: none;
-    border-radius: 6px;
-    transition: all 0.3s ease;
+    position: relative;
+    text-decoration: none;
 }
 
 .social-btn svg {
     width: 35px;
     height: 35px;
-    transition: all 0.3s ease;
+    transition: transform 0.2s ease;
 }
 
-.social-btn:hover {
+.social-btn::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 50%;
+    width: 0;
+    height: 2px;
     background: #1565c0;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.social-btn:hover::after {
+    width: 70%;
+}
+
+.social-btn:hover svg {
+    transform: translateY(-2px);
 }
 
 /* =========================
