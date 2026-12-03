@@ -104,14 +104,14 @@ a {
 .social-btn::after {
     content: '';
     position: absolute;
-    bottom: -5px;
     left: 50%;
+    bottom: -5px;
     width: 0;
     height: 5px;
     background: #1565c0;
     border-radius: 10px;
-    transition: width 0.3s ease;
     transform: translateX(-50%);
+    transition: width 0.3s ease;
 }
 
 .social-btn:hover::after {
